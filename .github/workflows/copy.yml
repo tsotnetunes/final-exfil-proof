@@ -1,0 +1,32 @@
+# Fetches the sealed days from finalexfil.com/proof and commits them. See README.md.
+name: Copy the day
+
+on:
+  schedule:
+    # the site seals at 21:50 and looks again at 23:50 UTC; the Bitcoin block is there by the next noon
+    - cron: "25 22 * * *"
+    - cron: "25 0 * * *"
+    - cron: "40 12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [copy.py, .github/workflows/copy.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: copy
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # no action of anybody else: git, Python and GitHub's own interface are enough
+      - name: Get this repository
+        run: git clone --quiet --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+      - name: Fetch, check and commit the days
+        run: python3 copy.py
