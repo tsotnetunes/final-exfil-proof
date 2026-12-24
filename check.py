@@ -44,6 +44,21 @@ def problems(list_text: str, line_text: str) -> list[str]:
     return out
 
 
+def words(said: dict) -> list[str]:
+    """A line of the list, the way somebody reads it."""
+    if "claim" in said:
+        return [f"{said['p']:>3}%  {said['claim']}"]
+    out = [f"{said['average']:>3}%  (so many of the earlier rumors came true)"]
+    if "stock" in said:  # since 24 Dec 2026, on trading days: seven levels for each of the next 63 trading days
+        low, high = (said["stock"]["levels"].index(level) for level in (10, 90))
+        for n in (1, 5, 21, 63):
+            move = said["stock"]["moves"][n - 1]
+            out.append(f"      the stock after {n:>2} trading day{'s' if n > 1 else ''}: {move[low]:+.1f}% to {move[high]:+.1f}%, 80 of 100 times")
+    if "test" in said:  # the SHA-256 of a file in tests/
+        out.append(f"      the test on {said['test']['rumors']} old rumors: {said['test']['sha256']}")
+    return out
+
+
 def main() -> None:
     if len(sys.argv) != 3:
         raise SystemExit(__doc__)
@@ -55,8 +70,8 @@ def main() -> None:
     says = json.loads(line_text)
     print(f"{says['day']}, {says['rumors']} rumors")
     for x in sorted(json.loads(list_text)["lines"], key=lambda x: x["slot"]):
-        said = json.loads(x["line"])
-        print(f"  {said['p']:>3}%  {said['claim']}" if "claim" in said else f"  {said['average']:>3}%  (so many of the earlier rumors came true)")
+        for text in words(json.loads(x["line"])):
+            print(" ", text)
     print("fingerprint", hashlib.sha256(line_text.encode()).hexdigest())
     print("The list is the one that was locked." if not wrong else "This is not the list that was locked.")
     sys.exit(1 if wrong else 0)
