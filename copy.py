@@ -1,9 +1,10 @@
 """Copies the sealed days from finalexfil.com/proof into this repository.
 
-Every day is checked before it is kept: the fingerprint has to be the SHA-256 of the sealed line, and the line has to
-name its day, its count and the fingerprint of the day before. A line that is already here never changes: when the
-site shows another one for the same day, or lacks a day that is here, this stops with an error and commits nothing.
-Only a witness's answer may still grow, because the Bitcoin block comes some hours later.
+Every day is checked before it is kept: the fingerprint has to be the SHA-256 of the sealed line, the line has to name
+its day, its count and the fingerprint of the day before, and the list of the evening has to lead to the root in the line
+(check.py). A line and a list that are already here never change: when the site shows another line for the same day, or
+lacks a day that is here, this stops with an error and commits nothing. Only a witness's answer may still grow, because
+the Bitcoin block comes some hours later.
 
 The commit is made through GitHub's own interface, without a name of ours, so GitHub signs and dates it.
 Python's standard library only. `python3 copy.py --dry` checks and shows what it would do.
@@ -21,8 +22,10 @@ import time
 import urllib.error
 import urllib.request
 
+from check import problems
+
 SITE = "https://finalexfil.com/proof"
-FILES = ("line.json", "bitcoin.ots", "digicert.tsr", "freetsa.tsr")
+FILES = ("line.json", "list.json", "bitcoin.ots", "digicert.tsr", "freetsa.tsr")
 AGENT = "final-exfil-proof copy (https://github.com/tsotnetunes/final-exfil-proof)"
 
 
@@ -83,6 +86,8 @@ def new_files(days: list[dict]) -> dict[str, bytes]:
             if done:
                 continue
             body = d["line"].encode() if name == "line.json" else get(f"{SITE}/{d['day']}/{name}")
+            if name == "list.json" and (wrong := problems(body.decode(), d["line"])):
+                raise SystemExit(f"{d['day']}: {'; '.join(wrong)}")
             if body != kept:
                 out[path] = body
     table = io.StringIO()
@@ -112,6 +117,8 @@ def message(new: dict[str, bytes], days: list[dict]) -> str:
             lines.append(f"{day}: {d['rumors']} open rumors, {d['seal']}")
         elif d["bitcoin"] and d["bitcoin"]["block"]:
             lines.append(f"{day}: in the Bitcoin chain, block {d['bitcoin']['block']}")
+        elif f"days/{day}/list.json" in new:
+            lines.append(f"{day}: the list with all {d['rumors']} numbers")
         else:
             lines.append(f"{day}: more answers of the witnesses")
     if not lines:
