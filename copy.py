@@ -146,7 +146,7 @@ def message(new: dict[str, bytes], days: list[dict]) -> str:
         lines.append(f"posts on X: what we say about {len(json.loads(new['posts.json'])['posts'])} of them")
     if not lines:
         return "The list of days"
-    return lines[0] if len(lines) == 1 else f"{len(lines)} news\n\n" + "\n".join(lines)
+    return "\n\n".join([lines[0], "\n".join(lines[1:])]).strip()
 
 
 def commit(new: dict[str, bytes], text: str) -> str:
