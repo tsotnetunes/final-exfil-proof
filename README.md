@@ -49,9 +49,15 @@ sha256sum tests/2026-12-24.json
 
 This test looks back. It is weaker than the numbers that were locked before the answer.
 
+## What X says
+
+[`posts.json`](posts.json) is a copy of [finalexfil.com/posts](https://finalexfil.com/posts): what people say about
+Anthropic on X, told in our own words, with a link to each post. When a post is deleted on X, our words about it stay
+there and here. They are no proof of a number, so nothing is locked about them; the history of the file shows every change.
+
 ## Who makes the copy
 
-[A workflow](.github/workflows/copy.yml) of this repository fetches the evenings three times a day. It works every
+[A workflow](.github/workflows/copy.yml) of this repository fetches the evenings and the posts three times a day. It works every
 fingerprint out again. When an evening that is already here looks different on the site, or is missing there, it stops
 with an error and changes nothing. Its commits are signed and dated by GitHub.
 

@@ -1,10 +1,13 @@
-"""Copies the sealed days from finalexfil.com/proof into this repository.
+"""Copies the sealed days from finalexfil.com/proof, and our words about posts on X, into this repository.
 
 Every day is checked before it is kept: the fingerprint has to be the SHA-256 of the sealed line, the line has to name
 its day, its count and the fingerprint of the day before, and the list of the evening has to lead to the root in the line
 (check.py). A line and a list that are already here never change: when the site shows another line for the same day, or
 lacks a day that is here, this stops with an error and commits nothing. Only a witness's answer may still grow, because
 the Bitcoin block comes some hours later.
+
+posts.json holds what finalexfil.com/posts says about each post, in our own words. It may change and grow, and its
+history here shows how. When it cannot be read, the days are copied all the same.
 
 The commit is made through GitHub's own interface, without a name of ours, so GitHub signs and dates it.
 Python's standard library only. `python3 copy.py --dry` checks and shows what it would do.
@@ -25,6 +28,7 @@ import urllib.request
 from check import problems
 
 SITE = "https://finalexfil.com/proof"
+POSTS = "https://finalexfil.com/posts/all.json"
 FILES = ("line.json", "list.json", "bitcoin.ots", "digicert.tsr", "freetsa.tsr")
 AGENT = "final-exfil-proof copy (https://github.com/tsotnetunes/final-exfil-proof)"
 
@@ -108,6 +112,23 @@ def is_open(ots: bytes) -> bool:
     return HAS_BLOCK not in ots and WAITS in ots
 
 
+def posts() -> bytes | None:
+    """What the site says about posts on X, when it is a whole answer and says something new. A list that has lost most of
+    its posts is not taken over: that is a fault of the site, not a change."""
+    try:
+        body = get(POSTS)
+        listed = json.loads(body)["posts"]
+        if not all(re.fullmatch(r"https://x\.com/i/status/\d{15,20}", p["link"]) and p["title"] for p in listed):
+            raise ValueError("a post without a link or a title")
+        kept = here("posts.json")
+        if kept is not None and len(listed) < len(json.loads(kept)["posts"]) * 0.8:
+            raise ValueError(f"only {len(listed)} posts are left")
+        return None if body == kept else body
+    except (SystemExit, ValueError, KeyError, TypeError) as error:
+        print(f"the posts were left out: {error}")
+        return None
+
+
 def message(new: dict[str, bytes], days: list[dict]) -> str:
     by_day = {d["day"]: d for d in days}
     lines = []
@@ -121,9 +142,11 @@ def message(new: dict[str, bytes], days: list[dict]) -> str:
             lines.append(f"{day}: the list with all {d['rumors']} numbers")
         else:
             lines.append(f"{day}: more answers of the witnesses")
+    if "posts.json" in new:
+        lines.append(f"posts on X: what we say about {len(json.loads(new['posts.json'])['posts'])} of them")
     if not lines:
         return "The list of days"
-    return lines[0] if len(lines) == 1 else f"{len(lines)} days\n\n" + "\n".join(lines)
+    return lines[0] if len(lines) == 1 else f"{len(lines)} news\n\n" + "\n".join(lines)
 
 
 def commit(new: dict[str, bytes], text: str) -> str:
@@ -163,6 +186,8 @@ def main() -> None:
         raise SystemExit("the site shows no day")
     check(days)
     new = new_files(days)
+    if (words := posts()) is not None:
+        new["posts.json"] = words
     if not new:
         print(f"{len(days)} days, all here and unchanged")
         return
