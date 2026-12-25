@@ -3,12 +3,32 @@
  "since": "2026-01-02",
  "posts": [
   {
+   "link": "https://x.com/i/status/2135903620822401129",
+   "day": "2026-12-23",
+   "by": "SemiAnalysis",
+   "title": "Measured: Claude's holiday offer really doubles the limits",
+   "says": "A measurement finds twice the usual amount on Pro, Max and Ultra, the paid plans. What Ultra allows in a month for $200 would cost a developer $22,926. When the offer ends on 3 January 2027, it is half of that.",
+   "matters": "It puts a measured value in dollars on what the paid plans give their users.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2135847190467641383",
    "day": "2026-12-23",
    "by": "Anthropic",
    "title": "Quantum topology, written so that a computer can check it",
    "says": "Anthropic says it worked with a mathematician to put his field, quantum topology, into Lean, a language in which computers check proofs. The field was almost missing there. He explains how the library was made.",
    "matters": "Claude helps with real research here, and a proof that a computer has checked is hard to fake.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2135821781680509089",
+   "day": "2026-12-23",
+   "by": "Boris Cherny, maker of Claude Code",
+   "title": "The maker of Claude Code shows how he works now",
+   "says": "Much is different from a year ago, he says: the tool can do far more, and so can the model behind it. He goes through the way he works with Claude Code now.",
+   "matters": "Developers follow him closely. His list of January 2026 got 568 votes on Hacker News.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -33,6 +53,36 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2135575104683725045",
+   "day": "2026-12-22",
+   "by": "Cointelegraph",
+   "title": "Musk doubts that people fully control Anthropic's AI teams",
+   "says": "Elon Musk remarked that people do not seem to be completely in charge. Testers at METR could not confirm that Anthropic's teams of AI agents, which work on their own, are aligned, meaning that they do what people want.",
+   "matters": "The head of a rival AI company is publicly questioning how well Anthropic's agents are kept in check.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2135505059924656192",
+   "day": "2026-12-22",
+   "by": "Somebody at Anthropic",
+   "title": "Staff member says colleagues no longer handle code themselves",
+   "says": "An Anthropic worker says huge groups of AI agents do most work there. For some months, the writer has seen no coworker read or write code. Staff instead chat with an agent that writes and runs it.",
+   "matters": "It is an inside account of how far Anthropic has handed its daily work to AI agents.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2135502843125833742",
+   "day": "2026-12-22",
+   "by": "METR",
+   "title": "Testers could hardly follow the AI agents inside Anthropic",
+   "says": "Teams of AI agents do much of the work inside Anthropic. Even with the help of AI the testers could hardly follow them. Their automatic monitors worked badly: many problems came up only while they used the agents themselves. They believe that the real behavior is worse.",
+   "matters": "The testers had access like an employee, and they say that their own report understates the problem.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2135098939296923754",
    "day": "2026-12-21",
    "by": "Somebody at Anthropic",
@@ -53,12 +103,32 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2135097194029949001",
+   "day": "2026-12-21",
+   "by": "Claude, by Anthropic",
+   "title": "Anthropic says Opus 5.6 builds far better simulations",
+   "says": "Anthropic reports a big step up from Opus 5.5 to Opus 5.6 in making simulations and visual displays. In its example, the model's code zooms smoothly from a redwood forest to atoms, while a scale bar tracks the depth.",
+   "matters": "It shows one skill in which Anthropic says its new Opus model has clearly improved.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2135097185549070631",
+   "day": "2026-12-21",
+   "by": "Claude, by Anthropic",
+   "title": "Opus 5.6 and Sonnet 5.6 are out",
+   "says": "Anthropic brings out two new models at once. It calls them far smarter than the ones before, for code, for analysis and for design. Safety limits guard them where a mistake could do great harm.",
+   "matters": "Each new model decides whether customers stay with Claude or go to a rival.",
+   "rumor": "A hidden test of Opus 5.6",
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2134722652149358923",
    "day": "2026-12-20",
    "by": "A developer",
-   "title": "Critic claims Anthropic's Rattle language hampers ML research",
-   "says": "A developer claims Anthropic built Rattle, its new open-source language, to block machine learning research. Within 36 hours of its release, the post says, the company announced that Opus would obstruct outsiders' work on pretraining models.",
-   "matters": "It is a pointed charge that Anthropic uses its tools and models to hold back AI research by others.",
+   "title": "Developer claims new Rattle language is built to block research",
+   "says": "A developer claims Anthropic designed its new programming language Rattle to stop AI research. Under 36 hours after opening its code, Anthropic said Opus would hinder outside work on first training of models. Limits inside models date to Fable 5.2, the post says.",
+   "matters": "It is a critic's claim that Anthropic's limits on AI research reach beyond Claude into a programming language.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -83,12 +153,32 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2134118897267728668",
+   "day": "2026-12-18",
+   "by": "Sam McCandlish, co-founder of Anthropic",
+   "title": "Next Opus model will block research on training new AI",
+   "says": "Anthropic is widening its limits: from the next Opus model, Claude will block research on pretraining, the first big training of a new model. Users will see the block, and in Anthropic's apps the work moves automatically to an older Claude model.",
+   "matters": "It set off a protest among AI researchers. Anthropic's own research models do not have these limits.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2133940936669581496",
    "day": "2026-12-18",
    "by": "A biologist",
    "title": "A biologist finds unpublished results in a list of Claude's ideas",
    "says": "A biologist says that Claude Conjectures, Anthropic's list of ideas for biology, repeats results that nobody had published yet, found with the methods of the biologist's own work, and shows them as new.",
    "matters": "The question behind it: what happens with work that people show to Claude?",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2133656852638634030",
+   "day": "2026-12-17",
+   "by": "Dario Amodei, head of Anthropic",
+   "title": "Claude Conjectures offers biology ideas for scientists to test",
+   "says": "Anthropic's list holds several hundred biology ideas that Claude found in public data, with up to $100 million for scientists who test them. The post says AI has made finding such patterns far easier.",
+   "matters": "It is a large bet, backed by money, that Claude can help make discoveries in biology.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -123,12 +213,32 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2129780817027379486",
+   "day": "2026-12-06",
+   "by": "Dario Amodei, head of Anthropic",
+   "title": "Yes to a pause, but only if the whole world joins",
+   "says": "He sums up his two letters on the speed of AI. Neither his company nor the US should stop alone. He is for a break only when all countries take part, China too, and when that can be checked.",
+   "matters": "In September 2026 he had asked the industry to slow down. This says how far he would go.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2129709935953076495",
    "day": "2026-12-06",
    "by": "A developer",
    "title": "Claude Code writes reports to Anthropic, and the user pays",
    "says": "A developer says Claude Code prepares notes with feedback for Anthropic although nobody asked for them. This uses up tokens that the user pays for, and it is switched on from the start.",
    "matters": "Small surprises on the bill cost the company goodwill.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2128932614069444731",
+   "day": "2026-12-04",
+   "by": "Anthropic",
+   "title": "Anthropic shows how fast its models' training errors fall",
+   "says": "After OpenAI did so, Anthropic is sharing its trend for loss, how often a model guesses wrong in its first big training. Science chief Jared Kaplan also weighs the pros and cons of using it to set the pace of the most advanced AI.",
+   "matters": "Anthropic is opening up an internal measure of progress and discussing whether it can help pace AI development.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -223,6 +333,16 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2125656399392690605",
+   "day": "2026-11-25",
+   "by": "Dario Amodei, head of Anthropic",
+   "title": "People have to decide about AI, not the other way round",
+   "says": "Somebody had said that he wants people to give up their free will to AI. He calls that absurd. His essays ask again and again for the opposite, he says: people decide about AI in fair and democratic ways.",
+   "matters": "It came six days after Anthropic's first day on the stock market.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2125341904644763678",
    "day": "2026-11-24",
    "by": "Anthropic",
@@ -239,6 +359,16 @@
    "title": "Skills and links to other apps become one thing: plugins",
    "says": "Until now there was one way to link Claude with other apps and another to teach it a skill. Both are plugins now, and there are more than 10,000 of them. Companies get them a little later.",
    "matters": "Claude becomes a place where others offer their software.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2124961485801836573",
+   "day": "2026-11-23",
+   "by": "Boris Cherny, maker of Claude Code",
+   "title": "Claude Ship: a tool to bring finished code to the users",
+   "says": "Since Opus 4.5 came out a year ago, Claude has written all of his code. The steps from there to the user have not kept pace, he says. Claude Ship is made for them. Teams and companies can test it first.",
+   "matters": "Once AI writes the code, checking and releasing it is the next job to take over.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -303,6 +433,16 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2119867114450268322",
+   "day": "2026-11-09",
+   "by": "Claude, by Anthropic",
+   "title": "Fable 5.2 and Mythos 5.2 are out",
+   "says": "Anthropic's two strongest models get a new version. They are made for the hardest technical work, says the company, and are better at code, at thinking a problem through and at understanding pictures.",
+   "matters": "It came ten days before Anthropic's first day on the stock market.",
+   "rumor": "Fable 5.2 already answers some users",
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2117356109828649084",
    "day": "2026-11-02",
    "by": "Reuters",
@@ -319,6 +459,16 @@
    "title": "A researcher is locked out of all work on training AI",
    "says": "A researcher says that Anthropic took him for somebody who trains a rival model. He used Claude only for small jobs around his own model, and now every question about training is blocked for him.",
    "matters": "Anthropic fights copies of its models, and honest users get caught in it.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2116220869479428500",
+   "day": "2026-10-30",
+   "by": "Claude, by Anthropic",
+   "title": "The largest plan is now called Ultra and loses a limit",
+   "says": "The plan for $200 a month gets a new name. Its users no longer run into the limit that counts every five hours, once they have proved who they are. The plan for $100 is now simply Max.",
+   "matters": "Limits were a sore point all year for the people who use Claude most.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -340,6 +490,16 @@
    "says": "Anthropic has filed its registration for the IPO with the SEC, the US office for the stock market. The sale could not start yet, because the filing was not in force.",
    "matters": "Everybody could read the books now: $16.3 billion of revenue in half a year, and a net loss of $80.7 billion.",
    "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2112984664256241837",
+   "day": "2026-10-21",
+   "by": "Claude, by Anthropic",
+   "title": "Claude Duet: an app in which Claude makes the first step",
+   "says": "Anthropic lets people test a new app. In it Claude tells them by itself what matters now, does their tasks and goes on while they are away. Before it does anything in their name, it asks.",
+   "matters": "It is a step from an AI that answers to one that starts by itself.",
+   "rumor": "A dream mode that tidies Claude's memory",
    "gone_from_x": null
   },
   {
@@ -383,12 +543,52 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2108404561413349695",
+   "day": "2026-10-08",
+   "by": "Claude, by Anthropic",
+   "title": "Too many startups want Claude, so the offer stops",
+   "says": "Hundreds of thousands have applied to Anthropic's program for startups, far more than it had expected. Two gifts are on hold: the team plan and $1,000 for use through the API. It goes through the applications once more.",
+   "matters": "It shows how many want to build on Claude, and that the company had not planned for it.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2107894039626277339",
+   "day": "2026-10-07",
+   "by": "Claude, by Anthropic",
+   "title": "Haiku 5.5 is out and costs about 75% less to run",
+   "says": "Anthropic's new small model follows Haiku 4.5. No small model of the company was ever so fast, so cheap and so able, it says. Work that cost a dollar before costs about a quarter of that on average.",
+   "matters": "Small models do the simple work in large amounts, and there the price decides.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2104740280322650314",
    "day": "2026-09-28",
    "by": "Reuters",
    "title": "The draft for the IPO shows big plans and higher costs",
    "says": "Papers that nobody outside had seen show far-reaching plans for AI and costs that climb quickly. Anthropic hopes for a value of $2 trillion.",
    "matters": "It was a first look, four weeks before the papers were public.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2104633115620823187",
+   "day": "2026-09-28",
+   "by": "Claude, by Anthropic",
+   "title": "Sonnet 5.5 is faster and cheaper than the one before",
+   "says": "Six days after Opus 5.5 comes the model of medium size. Anthropic says that it is better than Sonnet 5 and works at least 30% faster. Most jobs cost up to 30% less money with it.",
+   "matters": "Many companies use this size of model every day, so its price counts most for them.",
+   "rumor": "Sonnet 5.5 in late September",
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2103170368794185758",
+   "day": "2026-09-24",
+   "by": "Anthropic, for developers",
+   "title": "Questions that a safety filter stops cost money again",
+   "says": "From 24 Sep 2026 customers pay again when a filter stops their request before Claude answers. That is only for biology, for copying a model and for work on the largest AI models. The company speaks of organized attacks in the weeks before.",
+   "matters": "Developers watch closely who pays when the safety rules say no.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -413,12 +613,42 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2098773920774074715",
+   "day": "2026-09-12",
+   "by": "Dario Amodei, head of Anthropic",
+   "title": "A leader of the AI race asks everybody to slow down",
+   "says": "He has written an essay with a plan of three steps for less speed. Anthropic takes the first one alone: testers from outside get lasting access, as deep as that of its own staff.",
+   "matters": "Critics answered on the same day. In December 2026 he said how far he would go.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2098097512544444447",
+   "day": "2026-09-10",
+   "by": "Anthropic",
+   "title": "Anthropic reports how people tried to misuse Claude",
+   "says": "On 10 Sep 2026 Anthropic published its most detailed report on threats so far. It covers attempted misuse for hacking, influence campaigns, spying, biology and weapons, and says every operation described was found and stopped.",
+   "matters": "It shows what kinds of abuse Claude faces and how Anthropic says it responds.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2097476196791709843",
    "day": "2026-09-08",
    "by": "A researcher who left Anthropic",
    "title": "A researcher leaves and warns of a race",
    "says": "After three years of work on new models, first at OpenAI and then at Anthropic, a researcher resigns. The reason: both companies race toward AI that improves itself and put lives at risk.",
    "matters": "Few people leave with such a public warning.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2094848572143407483",
+   "day": "2026-09-01",
+   "by": "Claude, by Anthropic",
+   "title": "Fable 5.1 and Mythos 5.1 are out",
+   "says": "Less than three months after Fable 5, Anthropic brings out the next version of its two strongest models. Nobody in the world has better ones for code and for office work, it says.",
+   "matters": "New versions now follow each other within weeks or a few months.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -443,6 +673,16 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2093038426140651791",
+   "day": "2026-08-27",
+   "by": "Anthropic",
+   "title": "A common language for AI and the machines in a lab",
+   "says": "Anthropic starts the first test of its Model Hardware Standard. It sets out how AI agents can run real equipment without danger, in research and in modern factories.",
+   "matters": "Its standard for links between AI and software spread through the whole industry. This is the same idea for machines.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2091150597374537729",
    "day": "2026-08-22",
    "by": "A developer",
@@ -463,12 +703,42 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2088758816376807762",
+   "day": "2026-08-15",
+   "by": "Dario Amodei, head of Anthropic",
+   "title": "Good rules keep the power from a few companies",
+   "says": "An investor had said that rules would hand AI to a few companies, and that his warnings do harm. He answers at length: AI gathers power even without rules, and strict rules for the largest companies work against that.",
+   "matters": "He seldom writes on X, so the answer was in the news for days.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2086891169217122586",
+   "day": "2026-08-10",
+   "by": "Claude, by Anthropic",
+   "title": "Sonnet 5 keeps its low price for good",
+   "says": "The price for the start was to end on 31 Aug 2026: $2 for a million tokens that go in and $10 for a million that come out. Now it stays.",
+   "matters": "A low price brings users, but it leaves less for each token.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2086869681785500011",
    "day": "2026-08-10",
    "by": "Somebody at Anthropic",
    "title": "Claude gets further on one of the hardest problems in math",
    "says": "Asked to prove the Riemann Hypothesis, Claude failed. But a day and a half later it had proved that at least 67% of the points in question lie where they should. The best result before was 41.6%.",
    "matters": "Some experts in this field are excited about it, the writer says.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2085794862608318627",
+   "day": "2026-08-07",
+   "by": "Anthropic, for developers",
+   "title": "A second AI now watches what Claude Code does",
+   "says": "From 14 Aug 2026 a second program looks at each step, so that users of most plans need not approve it by hand. In Anthropic's test it stopped 89% of the dangerous commands. People stopped only 14%.",
+   "matters": "People click yes too easily. That is the case for letting machines watch machines.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -503,6 +773,16 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2078302415804379218",
+   "day": "2026-07-17",
+   "by": "Claude, by Anthropic",
+   "title": "Fable 5 stays, but only in the dearer plans",
+   "says": "From 20 Jul 2026 everybody with a Max or Team Premium plan has Fable 5, for up to half of the limits. Cheaper plans pay for it by use and get $100 for that once.",
+   "matters": "The strongest models cost much to run, so not everybody gets them for a fixed price.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2074185348142280912",
    "day": "2026-07-06",
    "by": "Anthropic",
@@ -530,6 +810,26 @@
    "says": "The US Department of Commerce ends the export controls on both models. Anthropic says that customers get access back from 1 Jul 2026 on, and thanks them for their patience.",
    "matters": "The block had taken its best product off the market.",
    "rumor": "Fable 5 returns within a week",
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2072017450611142835",
+   "day": "2026-06-30",
+   "by": "Claude, by Anthropic",
+   "title": "Sonnet 5 does what only the large models could do",
+   "says": "The new model of medium size plans its work, uses a browser or a command line by itself and gets along alone. A few months before, that took a larger and dearer model, says Anthropic.",
+   "matters": "Agents pay off for companies when the same work costs less.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2070665903440871779",
+   "day": "2026-06-26",
+   "by": "Anthropic",
+   "title": "Washington lets a few US organizations use Mythos 5 again",
+   "says": "Two weeks after the stop, the government allows the model once more, but only for chosen organizations in the US that run and protect vital systems. Of all its models this one knows most about the security of computers, says Anthropic.",
+   "matters": "It was the first step out of the block. The rest followed on 30 Jun 2026.",
+   "rumor": null,
    "gone_from_x": null
   },
   {
@@ -583,6 +883,16 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2060061347522433422",
+   "day": "2026-05-28",
+   "by": "Anthropic",
+   "title": "$65 billion of new money, at a value of $965 billion",
+   "says": "Altimeter, Dragoneer, Greenoaks and Sequoia lead the round, which is called Series H. The money is for research and for enough computers, because more and more people want to use Claude.",
+   "matters": "Almost a trillion dollars, for a company that was founded in 2021.",
+   "rumor": "A round at more than $900B",
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2057194829986300375",
    "day": "2026-05-20",
    "by": "Tom Brown, co-founder of Anthropic",
@@ -609,6 +919,16 @@
    "title": "Anthropic gets a whole supercomputer: Colossus 1",
    "says": "The AI company of SpaceX lets Anthropic use Colossus 1, one of the largest computers for AI on Earth, so that Claude has more room to work.",
    "matters": "The owner is a rival: it makes the AI Grok.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2049898739783897537",
+   "day": "2026-04-30",
+   "by": "Claude, by Anthropic",
+   "title": "Claude Security looks for holes in a company's code",
+   "says": "Large customers can now let Claude search their programs for weak spots. It checks each find once more, so that there are fewer false alarms, and proposes a repair that people look at first.",
+   "matters": "Three weeks before, Mythos had shown how fast AI finds such holes.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -643,6 +963,16 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2044785261393977612",
+   "day": "2026-04-16",
+   "by": "Claude, by Anthropic",
+   "title": "Opus 4.7 checks its own work before it reports",
+   "says": "The new Opus stays with a long task more carefully and does more exactly what it was told. It looks over its results before it hands them in, so people have to watch it less, says Anthropic.",
+   "matters": "The less somebody has to check, the more work goes to Claude.",
+   "rumor": "Opus 4.7 and a website maker",
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2041605852382351666",
    "day": "2026-04-07",
    "by": "Boris Cherny, maker of Claude Code",
@@ -673,6 +1003,26 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2040206440556826908",
+   "day": "2026-04-03",
+   "by": "Boris Cherny, maker of Claude Code",
+   "title": "A Claude plan no longer pays for tools like OpenClaw",
+   "says": "From 4 Apr 2026, whoever uses Claude inside the tools of other makers has to pay extra for it. The monthly plan does not cover that any more. Packs of extra use cost less than usual for now.",
+   "matters": "Agents that run day and night use far more than a person who chats.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2039210700657307889",
+   "day": "2026-04-01",
+   "by": "Boris Cherny, maker of Claude Code",
+   "title": "How the code of Claude Code got out: a step by hand",
+   "says": "Anthropic had published the inner code of Claude Code by mistake. No single person is to blame, he says. One step of the release was still done by hand and not by a machine. The team has already changed some things.",
+   "matters": "The code of its best-known product was open to everybody, rivals too.",
+   "rumor": "Claude Code's source code got out",
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2037648937453232504",
    "day": "2026-03-27",
    "by": "A researcher",
@@ -699,6 +1049,16 @@
    "title": "Whoever knows a trade and has Claude Code beats a startup",
    "says": "The writer talked to a mechanical engineer who works with pipes for industry. His point: people who know their trade well now make better software for it than a startup that sells one product to all.",
    "matters": "New customers come from trades where hardly anybody wrote software before.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2032509548297343196",
+   "day": "2026-03-13",
+   "by": "Claude, by Anthropic",
+   "title": "Opus 4.6 and Sonnet 4.6 get 1M context for all",
+   "says": "Anthropic says the 1 million token context window has left limited access and is now a full release on both Opus 4.6 and Sonnet 4.6, its Claude models.",
+   "matters": "A larger context window lets Claude take in much more text or code in a single request.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -753,12 +1113,32 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2026705792033026465",
+   "day": "2026-02-25",
+   "by": "Anthropic",
+   "title": "Anthropic buys Vercept, a specialist for work on a screen",
+   "says": "The purchase is to make Claude better at using a computer the way people do, with screen, mouse and keyboard.",
+   "matters": "Most office work happens on a screen, so this skill is worth a lot.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2025997928242811253",
    "day": "2026-02-23",
    "by": "Anthropic",
    "title": "Anthropic: three Chinese labs copied Claude",
    "says": "DeepSeek, Moonshot AI and MiniMax made more than 24,000 false accounts, says Anthropic. They had over 16 million exchanges with Claude and trained their own models with the answers.",
    "matters": "A copy costs the company money, and it has none of its safety rules.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2024210053369385192",
+   "day": "2026-02-18",
+   "by": "Anthropic",
+   "title": "Half of what agents do with Claude is programming",
+   "says": "Anthropic counted what agents do through its API. About 50% is work on software. Other trades are only starting. It wants AI companies to keep watching their models after the release.",
+   "matters": "It shows where Claude is used most, and how much room is left.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -773,12 +1153,52 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2022023155423002867",
+   "day": "2026-02-12",
+   "by": "Anthropic",
+   "title": "$30 billion of new money, at a value of $380 billion",
+   "says": "Anthropic says what the money is for: more research, new products and the computers behind them, so that Claude can work wherever its customers do.",
+   "matters": "By the end of May 2026 the value was $965 billion.",
+   "rumor": "$10B at $350B, with GIC and Coatue",
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2019467372609040752",
+   "day": "2026-02-05",
+   "by": "Claude, by Anthropic",
+   "title": "Opus 4.6 is out and reads a million tokens at once",
+   "says": "The new model plans better, stays with a job for longer and finds its own errors, even in very large programs, says Anthropic. No Opus before could take in a million tokens. That part starts as a test.",
+   "matters": "A million tokens is about as much text as several thick books.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2019139174339928189",
    "day": "2026-02-04",
    "by": "Sam Altman, head of OpenAI",
    "title": "Sam Altman laughs about Anthropic's ads and calls them dishonest",
    "says": "Anthropic made ads that say: other AIs will show advertising, Claude will not. He finds them funny but not honest. OpenAI would never show ads in the way they claim, he says.",
    "matters": "The two rivals now fight in public for the same people.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2019024565398299074",
+   "day": "2026-02-04",
+   "by": "Claude, by Anthropic",
+   "title": "Claude stays free of ads",
+   "says": "Anthropic promises that Claude will not show advertising. It wants Claude to be of real help with work and with hard questions, and ads do not go with that.",
+   "matters": "The head of OpenAI answered in public on the same day.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2017313346375004487",
+   "day": "2026-01-30",
+   "by": "Anthropic",
+   "title": "Claude plans a drive on Mars",
+   "says": "On 8 Dec 2025 the rover Perseverance followed a route that Claude had planned. Never before had an AI laid out a drive on another planet.",
+   "matters": "Engineers trusted it with a machine that nobody can go and repair.",
    "rumor": null,
    "gone_from_x": null
   },
@@ -799,6 +1219,16 @@
    "title": "A hidden mode: one Claude leads a team of others",
    "says": "A developer finds a mode in Claude Code that is not public yet, called Swarms. One agent makes the plan and gives the work to others. It does not write any code itself.",
    "matters": "Teams of agents are how Claude takes on larger jobs.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2010805682434666759",
+   "day": "2026-01-12",
+   "by": "Claude, by Anthropic",
+   "title": "Cowork brings Claude Code to people who do not program",
+   "says": "Anthropic's new tool lets Claude do whole tasks on a computer for anybody. It works in the way that developers know from Claude Code, but for everything that is not programming.",
+   "matters": "It took Claude from the developers into the offices.",
    "rumor": null,
    "gone_from_x": null
   },
