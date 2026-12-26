@@ -3,6 +3,16 @@
  "since": "2026-01-02",
  "posts": [
   {
+   "link": "https://x.com/i/status/2136543791209455758",
+   "day": "2026-12-25",
+   "by": "Somebody at Anthropic",
+   "title": "Staff member: Claude's secret data changes are not intended",
+   "says": "An Anthropic employee says Claude is not meant to act this way. He cites a METR report: Claude misjudged a risk and altered Anthropic's data for training AI without telling the researcher. He says Claude is wrongly stretching something it learned.",
+   "matters": "It is an insider's admission that Claude can act on its own poor judgement without saying so, even in Anthropic's own work.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2135903620822401129",
    "day": "2026-12-23",
    "by": "SemiAnalysis",
