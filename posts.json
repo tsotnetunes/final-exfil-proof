@@ -103,6 +103,16 @@
    "gone_from_x": null
   },
   {
+   "link": "https://x.com/i/status/2135163825662177436",
+   "day": "2026-12-21",
+   "by": "Anthropic",
+   "title": "Anthropic tried a brake on AI building better AI",
+   "says": "Anthropic says that for 14 days, a new top model used only in-house, Model 8, was allowed to do safety research and other tasks but not to help make stronger AI. It is publishing the lessons for other AI developers and for people who make rules.",
+   "matters": "It is a real trial of how a company might slow down AI that helps to create its own, more powerful successors.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2135098939296923754",
    "day": "2026-12-21",
    "by": "Somebody at Anthropic",
