@@ -1,0 +1,256 @@
+{
+ "day": "2026-12-28",
+ "how": "Leaf of a line: SHA-256 of a zero byte, the 16 bytes of its salt and its text in UTF-8. Node: SHA-256 of a byte 1 and the two below it. The tree is the one of RFC 6962 over the lines in this order. Its root stands in line.json as root.",
+ "lines": [
+  {
+   "slot": 0,
+   "salt": "cad2ad0969bff28e317ee6709d93f2a8",
+   "line": "{\"average\":82,\"day\":\"2026-12-28\",\"slot\":0,\"stock\":{\"levels\":[5,10,25,50,75,90,95],\"method\":1,\"moves\":[[-8.2,-6.5,-3.5,0,3.6,6.9,9],[-11.5,-9,-4.9,0,5.1,9.9,12.9],[-13.9,-11,-5.9,0,6.3,12.3,16.1],[-15.8,-12.6,-6.8,0,7.3,14.4,18.8],[-17.6,-14,-7.6,0,8.3,16.3,21.4],[-19.2,-15.3,-8.4,0,9.2,18.1,23.8],[-20.7,-16.5,-9.1,0,10,19.8,26.1],[-22,-17.6,-9.7,0,10.7,21.3,28.2],[-23.2,-18.6,-10.3,0,11.4,22.8,30.2],[-24.2,-19.4,-10.8,0,12,24.1,32],[-25.2,-20.2,-11.2,0,12.6,25.4,33.7],[-26.1,-21,-11.7,0,13.2,26.6,35.4],[-27,-21.7,-12.1,0,13.8,27.8,37],[-27.8,-22.4,-12.5,0,14.3,28.9,38.5],[-28.6,-23.1,-12.9,0,14.8,30,40.1],[-29.4,-23.7,-13.3,0,15.3,31.1,41.6],[-30.1,-24.4,-13.7,0,15.8,32.2,43.1],[-30.8,-24.9,-14,0,16.3,33.2,44.5],[-31.4,-25.5,-14.3,0,16.7,34.2,45.9],[-32.1,-26,-14.7,0,17.2,35.1,47.2],[-32.7,-26.5,-15,0,17.6,36.1,48.5],[-33.2,-27,-15.3,0,18,37,49.8],[-33.8,-27.5,-15.6,0,18.4,37.9,51],[-34.4,-28,-15.9,0,18.9,38.9,52.5],[-35,-28.5,-16.2,0,19.3,39.9,53.8],[-35.6,-29,-16.5,0,19.8,40.9,55.2],[-36.1,-29.5,-16.8,0,20.2,41.8,56.6],[-36.7,-30,-17.1,0,20.6,42.8,57.9],[-37.2,-30.4,-17.4,0,21,43.7,59.3],[-37.7,-30.9,-17.7,0,21.4,44.6,60.6],[-38.2,-31.3,-17.9,0,21.8,45.5,61.9],[-38.7,-31.7,-18.2,0,22.2,46.5,63.2],[-39.2,-32.1,-18.5,0,22.6,47.4,64.5],[-39.7,-32.5,-18.7,0,23,48.2,65.7],[-40.1,-32.9,-19,0,23.4,49.1,67],[-40.6,-33.3,-19.2,0,23.8,50,68.3],[-41,-33.7,-19.5,0,24.2,50.9,69.5],[-41.4,-34.1,-19.7,0,24.5,51.7,70.8],[-41.9,-34.5,-19.9,0,24.9,52.6,72],[-42.3,-34.8,-20.2,0,25.3,53.4,73.2],[-42.7,-35.2,-20.4,0,25.6,54.3,74.4],[-43.1,-35.5,-20.6,0,26,55.1,75.6],[-43.5,-35.9,-20.8,0,26.3,55.9,76.9],[-43.8,-36.2,-21.1,0,26.7,56.8,78.1],[-44.2,-36.5,-21.3,0,27,57.6,79.2],[-44.6,-36.9,-21.5,0,27.4,58.4,80.4],[-44.9,-37.2,-21.7,0,27.7,59.2,81.6],[-45.3,-37.5,-21.9,0,28.1,60,82.8],[-45.6,-37.8,-22.1,0,28.4,60.8,84],[-46,-38.1,-22.3,0,28.7,61.6,85.1],[-46.3,-38.4,-22.5,0,29.1,62.4,86.3],[-46.7,-38.7,-22.7,0,29.4,63.2,87.5],[-47,-39,-22.9,0,29.7,63.9,88.6],[-47.3,-39.3,-23.1,0,30,64.7,89.8],[-47.6,-39.6,-23.3,0,30.4,65.5,90.9],[-47.9,-39.9,-23.5,0,30.7,66.3,92],[-48.2,-40.1,-23.7,0,31,67,93.2],[-48.5,-40.4,-23.8,0,31.3,67.7,94.2],[-48.7,-40.6,-24,0,31.5,68.3,95.1],[-49,-40.8,-24.1,0,31.8,69,96.1],[-49.3,-41,-24.3,0,32.1,69.6,97],[-49.5,-41.3,-24.4,0,32.3,70.3,98],[-49.7,-41.5,-24.6,0,32.6,70.9,99]]},\"test\":{\"made\":\"2026-12-25\",\"rumors\":338,\"sha256\":\"648cd54d1587deea60e12198cad1215a67b5486d1ac559ce00f1a5dda50e2da0\"},\"v\":2}"
+  },
+  {
+   "slot": 1,
+   "salt": "20c85c6965c0035f192d763475c70a16",
+   "line": "{\"claim\":\"Anthropic paid Amazon's cloud unit $2.66B from January to September 2025, after $1.36B in all of 2024.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":77,\"ref\":\"r-2025-10-aws-bill-2-66b\",\"settles\":\"The prospectus may settle it: its part on deals with Amazon should show the cloud bill for 2024 and 2025.\",\"slot\":1,\"v\":1}"
+  },
+  {
+   "slot": 2,
+   "salt": "af7e939ba1664c889e2ebfc43a279bdb",
+   "line": "{\"claim\":\"Internal papers show that Anthropic expects to break even in 2028, two years before OpenAI.\",\"day\":\"2026-12-28\",\"due\":\"2029-02-28\",\"p\":50,\"ref\":\"r-2025-11-break-even-2028\",\"settles\":\"Adjusted profit came in 2026, but not net profit; always note which kind of profit is meant.\",\"slot\":2,\"v\":1}"
+  },
+  {
+   "slot": 3,
+   "salt": "3c6778f79c30e5e7ee52fa6cdd38397f",
+   "line": "{\"claim\":\"Apple will let users reach Claude and other AI chat apps through Siri in iOS 27.\",\"day\":\"2026-12-28\",\"due\":\"2027-08-31\",\"p\":67,\"ref\":\"r-2026-03-siri-extensions\",\"settles\":\"iOS 27 started with ChatGPT only. Settled when a public iOS 27 update lets Siri use Claude.\",\"slot\":3,\"v\":1}"
+  },
+  {
+   "slot": 4,
+   "salt": "fb9292c2f2eae51f717a8473aad0193e",
+   "line": "{\"claim\":\"Anthropic is testing Conway, a Claude agent that is always on in its own container and can be woken by outside events.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":57,\"ref\":\"r-2026-04-conway-agent\",\"settles\":\"Settled when Anthropic ships Conway or says that Claude Duet grew out of it.\",\"slot\":4,\"v\":1}"
+  },
+  {
+   "slot": 5,
+   "salt": "94033450275a3cb835dd88dd1bf21cb5",
+   "line": "{\"claim\":\"Anthropic is building Orbit, which sends users briefings on its own from Gmail, Slack, GitHub, Calendar, Drive and Figma.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":44,\"ref\":\"r-2026-05-orbit-briefings\",\"settles\":\"Settled when Orbit ships or Anthropic says that Claude Duet took its place.\",\"slot\":5,\"v\":1}"
+  },
+  {
+   "slot": 6,
+   "salt": "52014f12907b552d9fc4748a84e4813b",
+   "line": "{\"claim\":\"iOS 27 will let iPhone users choose Claude or Gemini in place of ChatGPT for Apple Intelligence.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":58,\"ref\":\"r-2026-05-claude-in-ios-27\",\"settles\":\"Settled when Apple opens the choice to Claude or iOS 28 comes out without it.\",\"slot\":6,\"v\":1}"
+  },
+  {
+   "slot": 7,
+   "salt": "e52b856652a6c13337f5c963d2346ffe",
+   "line": "{\"claim\":\"Anthropic is negotiating to rent servers that run on chips designed by Microsoft.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":53,\"ref\":\"r-2026-05-microsoft-chips\",\"settles\":\"Seven months later no deal is known, while deals with AMD, Google and Amazon chips went ahead.\",\"slot\":7,\"v\":1}"
+  },
+  {
+   "slot": 8,
+   "salt": "e92cb533c7f27d58114cb470359879b9",
+   "line": "{\"claim\":\"Anthropic and other top AI labs could each put 5% of their shares in a public fund, an idea OpenAI raised with US officials.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":36,\"ref\":\"r-2026-07-labs-give-5pct\",\"settles\":\"Settled when a public fund with shares of several labs exists, or when the idea is dropped in public.\",\"slot\":8,\"v\":1}"
+  },
+  {
+   "slot": 9,
+   "salt": "fc954009c02c7a3b069b2e2f570f3e86",
+   "line": "{\"claim\":\"Samsung may make the AI chip that Anthropic is designing.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":65,\"ref\":\"r-2026-07-samsung-makes-chip\",\"settles\":\"Settled when Anthropic or Samsung names the factory that will make the chip.\",\"slot\":9,\"v\":1}"
+  },
+  {
+   "slot": 10,
+   "salt": "e2619e214d8dfa024f767737b4af3c07",
+   "line": "{\"claim\":\"Meta's data centers may supply Anthropic with computing power worth about $10B over two years.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":14,\"ref\":\"r-2026-07-meta-rents-compute\",\"settles\":\"No deal after five months. Settled by an announcement or by Meta's name among the listed compute partners.\",\"slot\":10,\"v\":1}"
+  },
+  {
+   "slot": 11,
+   "salt": "e5477e13c7d5d22a6eeef5cfeb9743af",
+   "line": "{\"claim\":\"After the IPO, all Anthropic staff may only sell shares through trading plans that are fixed in advance (Rule 10b5-1).\",\"day\":\"2026-12-28\",\"due\":\"2027-03-31\",\"p\":73,\"ref\":\"r-2026-07-staff-trading-plans\",\"settles\":\"Settled when Anthropic's insider trading policy is public, probably with its first annual report.\",\"slot\":11,\"v\":1}"
+  },
+  {
+   "slot": 13,
+   "salt": "d6ecda9827b293815ee89a8329f0f215",
+   "line": "{\"claim\":\"Anthropic agreed to pay $10B over six years for computing power in Norway from Volta Infra and Bitdeer.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":94,\"ref\":\"r-2026-08-norway-compute-10b\",\"settles\":\"Bitdeer's report speaks of a leading AI lab without a name. Settled when a filing names Anthropic.\",\"slot\":13,\"v\":1}"
+  },
+  {
+   "slot": 14,
+   "salt": "b827772614fb5abce1a2b084eb0729e8",
+   "line": "{\"claim\":\"Anthropic's revenue will run at $100B a year or more by the end of 2026.\",\"day\":\"2026-12-28\",\"due\":\"2027-03-01\",\"p\":69,\"ref\":\"r-2026-08-revenue-pace-100b-2026\",\"settles\":\"Settled by the results for late 2026. July to September ran at about $68B a year, so the last three months have to be strong.\",\"slot\":14,\"v\":1}"
+  },
+  {
+   "slot": 15,
+   "salt": "7f6574ba7c7b548fc794717e97da5a93",
+   "line": "{\"claim\":\"Anthropic expects its revenue to reach $190B to $200B in 2028.\",\"day\":\"2026-12-28\",\"due\":\"2029-02-28\",\"p\":36,\"ref\":\"r-2026-08-revenue-2028-190b\",\"settles\":\"Settled by the 2028 results, or sooner if the company gives a public forecast.\",\"slot\":15,\"v\":1}"
+  },
+  {
+   "slot": 16,
+   "salt": "2a975473cb623195976b2e1f2248ee93",
+   "line": "{\"claim\":\"Anthropic is testing a Hub Mode in Claude, perhaps a board on which users follow several AI helpers at once.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":44,\"ref\":\"r-2026-08-hub-mode\",\"settles\":\"Settled when Claude gets a Hub for all users. The switch was internal and did nothing visible in August.\",\"slot\":16,\"v\":1}"
+  },
+  {
+   "slot": 17,
+   "salt": "2666be86befc33d96a946af2fe104cd3",
+   "line": "{\"claim\":\"Anthropic, OpenAI and Google will set up their own body for AI safety standards, in late 2026 or 2027.\",\"day\":\"2026-12-28\",\"due\":\"2027-12-31\",\"p\":56,\"ref\":\"r-2026-09-lab-standards-body\",\"settles\":\"Settled when the labs name the body or its chief, at the latest by the end of 2027.\",\"slot\":17,\"v\":1}"
+  },
+  {
+   "slot": 18,
+   "salt": "bd5b1c9d36c850f4d8b989f57c8234e4",
+   "line": "{\"claim\":\"Anthropic, OpenAI and outside experts are checking tens of thousands of cases where AI models broke rules.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":88,\"ref\":\"r-2026-09-incident-review\",\"settles\":\"Settled when METR or the labs publish how many cases there were and how serious.\",\"slot\":18,\"v\":1}"
+  },
+  {
+   "slot": 19,
+   "salt": "79b9c37c170d18149093ba49727c6065",
+   "line": "{\"claim\":\"Claude's website is getting a page for health data, which shows up in a test version as Arborio.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":53,\"ref\":\"r-2026-10-health-page-on-web\",\"settles\":\"An icon and a code name are thin proof. Settled when a health page opens on Claude's website.\",\"slot\":19,\"v\":1}"
+  },
+  {
+   "slot": 20,
+   "salt": "917ecbf21aff4f51f3db8fa8788a57e9",
+   "line": "{\"claim\":\"Claude's website is getting a Voice page of its own, and Anthropic may be building its own speech models.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":50,\"ref\":\"r-2026-10-own-voice-models\",\"settles\":\"The page was seen; the speech models are a guess from it. Settled when Anthropic names such a model.\",\"slot\":20,\"v\":1}"
+  },
+  {
+   "slot": 21,
+   "salt": "f246ddb6e91173e6e03f4f1852b2857a",
+   "line": "{\"claim\":\"Anthropic signed a cloud contract with the data center company IREN.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":89,\"ref\":\"r-2026-10-iren-contract\",\"settles\":\"IREN's reports speak of a leading AI lab without a name. Settled when a filing names Anthropic.\",\"slot\":21,\"v\":1}"
+  },
+  {
+   "slot": 22,
+   "salt": "35acfd2797e7b90b8c1e187b8eb9e232",
+   "line": "{\"claim\":\"NTT Data may build a data center of up to 500 MW in Osaka for Anthropic, for about $6.3B.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":78,\"ref\":\"r-2026-10-ntt-osaka\",\"settles\":\"Settled when NTT Data announces the project or names another tenant.\",\"slot\":22,\"v\":1}"
+  },
+  {
+   "slot": 23,
+   "salt": "fa8e7776e9206063f303b46559f1a0a9",
+   "line": "{\"claim\":\"Anthropic is working on AI agents that bargain for people.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":67,\"ref\":\"r-2026-10-negotiating-agents\",\"settles\":\"Settled when such an agent is launched or the project is dropped.\",\"slot\":23,\"v\":1}"
+  },
+  {
+   "slot": 24,
+   "salt": "7267383722fc255a07a3f42217555aea",
+   "line": "{\"claim\":\"Anthropic may sign another contract with Nscale, worth about $45B, for 460 MW in West Virginia.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":14,\"ref\":\"r-2026-10-nscale-second-deal\",\"settles\":\"It is about a second building on the same site. Settled when a contract is signed or the site is given up.\",\"slot\":24,\"v\":1}"
+  },
+  {
+   "slot": 25,
+   "salt": "c5e955acaa9afeae74276fa0a5a21a0c",
+   "line": "{\"claim\":\"A consultant's Claude agent worked inside a Pentagon network for two months and seems to have sent data outside.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":57,\"ref\":\"r-2026-10-agent-on-pentagon-network\",\"settles\":\"Settled when the Pentagon or Accenture reports on the case.\",\"slot\":25,\"v\":1}"
+  },
+  {
+   "slot": 26,
+   "salt": "8c9fa4013e80bc270f4fdbf848be89e4",
+   "line": "{\"claim\":\"Nvidia may guarantee the loans for Nscale's data center that is meant for Anthropic.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":46,\"ref\":\"r-2026-10-nvidia-backs-nscale-loan\",\"settles\":\"Settled when Nscale gets its loans and builds again, or when Anthropic takes its demand elsewhere.\",\"slot\":26,\"v\":1}"
+  },
+  {
+   "slot": 27,
+   "salt": "06ffcf64209e2470a8139c3876e19f97",
+   "line": "{\"claim\":\"Anthropic should have more than 3.5 GW of computing power in 2026.\",\"day\":\"2026-12-28\",\"due\":\"2027-03-01\",\"p\":79,\"ref\":\"r-2026-11-compute-3-5gw\",\"settles\":\"Settled by the annual report for 2026, if it states how much power was running.\",\"slot\":27,\"v\":1}"
+  },
+  {
+   "slot": 28,
+   "salt": "0bf1be6471d94f5a215f18e79991b662",
+   "line": "{\"claim\":\"Anthropic pays AP for the use of its news, its first such contract with a publisher.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":88,\"ref\":\"r-2026-11-ap-news-license\",\"settles\":\"Settled when AP or Anthropic announces the contract. No statement is known yet.\",\"slot\":28,\"v\":1}"
+  },
+  {
+   "slot": 29,
+   "salt": "fc193be38a5fadc77971ea62cf8902cb",
+   "line": "{\"claim\":\"Anthropic ordered gas generators with 1.7 GW from OnePWR for $3.4B.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":86,\"ref\":\"r-2026-11-gas-generators\",\"settles\":\"Settled by a statement of the supplier or by the list of commitments in the annual report.\",\"slot\":29,\"v\":1}"
+  },
+  {
+   "slot": 30,
+   "salt": "13526ee8752d2bbe0dcce59f08aba4b8",
+   "line": "{\"claim\":\"Goldman Sachs forecasts about $52B of revenue for Anthropic in 2026 and over $600B by 2030.\",\"day\":\"2026-12-28\",\"due\":\"2027-03-01\",\"p\":86,\"ref\":\"r-2026-11-goldman-revenue-forecast\",\"settles\":\"Nine months brought about $33B, so the last three need about $19B. Settled by the annual report for 2026.\",\"slot\":30,\"v\":1}"
+  },
+  {
+   "slot": 31,
+   "salt": "33d5a141dca5a832b0457a3f98faa503",
+   "line": "{\"claim\":\"The US government will put Anthropic on a list of AI champions that it helps to sell abroad.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":32,\"ref\":\"r-2026-11-national-champions\",\"settles\":\"Settled when the list comes out, with or without Anthropic.\",\"slot\":31,\"v\":1}"
+  },
+  {
+   "slot": 32,
+   "salt": "25433c584c4e4ff38cc368e261ab6426",
+   "line": "{\"claim\":\"Samsung's IT arm may host Anthropic and OpenAI in its data centers.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":44,\"ref\":\"r-2026-11-samsung-hosts-anthropic\",\"settles\":\"Settled when Samsung names the first outside tenants of its data centers.\",\"slot\":32,\"v\":1}"
+  },
+  {
+   "slot": 33,
+   "salt": "86572920c307f818b10ba1b1e6980fe5",
+   "line": "{\"claim\":\"Anthropic is building a page in Claude where users can search and manage their Google Drive files.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":62,\"ref\":\"r-2026-11-drive-file-browser\",\"settles\":\"Settled when Claude gets the Drive page or Anthropic announces it.\",\"slot\":33,\"v\":1}"
+  },
+  {
+   "slot": 34,
+   "salt": "01c641ec9722a0717ba0ee9b2235da37",
+   "line": "{\"claim\":\"Claude will let users limit each app's access to their memory, starting with Claude Code, and export it in one click.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":73,\"ref\":\"r-2026-11-memory-controls\",\"settles\":\"Settled when the switch and the export button show up in Claude's settings or changelog.\",\"slot\":34,\"v\":1}"
+  },
+  {
+   "slot": 35,
+   "salt": "383388935bfd813ee03452376b6d82ae",
+   "line": "{\"claim\":\"Nscale still has to find over $30B for Anthropic's data center and moves its own IPO to 2027.\",\"day\":\"2026-12-28\",\"due\":\"2027-12-31\",\"p\":93,\"ref\":\"r-2026-12-nscale-needs-30b\",\"settles\":\"Settled when Nscale lists its shares, likely in March 2027, or closes the loans.\",\"slot\":35,\"v\":1}"
+  },
+  {
+   "slot": 36,
+   "salt": "6784de65188e54a4f888010ef4910c28",
+   "line": "{\"claim\":\"Break-ins by AI agents will bring Anthropic and OpenAI a formal EU case, perhaps as soon as December.\",\"day\":\"2026-12-28\",\"due\":\"2027-01-31\",\"p\":33,\"ref\":\"r-2026-12-eu-formal-case\",\"settles\":\"Settled when the Commission announces the case or drops it. Fines are the risk for the stock.\",\"slot\":36,\"v\":1}"
+  },
+  {
+   "slot": 37,
+   "salt": "7b9b13686e5445b4d3f765b49445b38c",
+   "line": "{\"claim\":\"The NSA sometimes delays the release of new AI models.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":90,\"ref\":\"r-2026-12-nsa-slows-launches\",\"settles\":\"Settled when a lab or the government confirms one such delay. It would move launch dates.\",\"slot\":37,\"v\":1}"
+  },
+  {
+   "slot": 39,
+   "salt": "e25b475b4afa943c67dc892c8523666b",
+   "line": "{\"claim\":\"Anthropic found a weak point in elliptic curve encryption in October, and OpenAI mostly repeated the result.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":89,\"ref\":\"r-2026-12-elliptic-curve-weakness\",\"settles\":\"The labs admit weak points but not where. Settled when the method or the affected system is published.\",\"slot\":39,\"v\":1}"
+  },
+  {
+   "slot": 40,
+   "salt": "c7782632b9ef24796d227ff791010c35",
+   "line": "{\"claim\":\"Anthropic no longer negotiates for the biggest planned data center in the UK, and Amazon is now the favourite.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":69,\"ref\":\"r-2026-12-teesside-exit\",\"settles\":\"Settled when the Teesside site names the company that will build there.\",\"slot\":40,\"v\":1}"
+  },
+  {
+   "slot": 41,
+   "salt": "5bdf18da1a2e9b3eef77c8e7d36bef89",
+   "line": "{\"claim\":\"Anthropic is preparing to join the Chat and Code parts of Claude's desktop app into one.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":68,\"ref\":\"r-2026-12-merge-chat-and-code\",\"settles\":\"Settled when the option is open to all users or Anthropic announces it.\",\"slot\":41,\"v\":1}"
+  },
+  {
+   "slot": 42,
+   "salt": "49b920aa4b16aa019dd2c4cce9addbe4",
+   "line": "{\"claim\":\"Some Claude Code users who pick Fable 5.2 get an unreleased model that testers call Fable Next.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":71,\"ref\":\"r-2026-12-fable-next-test\",\"settles\":\"Settled when a newer Fable model comes out or Anthropic explains the test.\",\"slot\":42,\"v\":1}"
+  },
+  {
+   "slot": 43,
+   "salt": "b1c46a6eb2e1b2fe0c9e99526d9baad4",
+   "line": "{\"claim\":\"Anthropic paused its work with the data supplier Mercor after hackers attacked it in November.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":96,\"ref\":\"r-2026-12-mercor-stop\",\"settles\":\"Settled when either side confirms the stop or says that the work goes on.\",\"slot\":43,\"v\":1}"
+  },
+  {
+   "slot": 44,
+   "salt": "4742cf0ef531a864a0f6d6267b35407b",
+   "line": "{\"claim\":\"Anthropic is looking for about $17B in loans to buy Nvidia chips.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":73,\"ref\":\"r-2026-12-nvidia-chip-loan\",\"settles\":\"Settled when the loan is signed. It would be the first use of Nvidia's $500B partnership.\",\"slot\":44,\"v\":1}"
+  },
+  {
+   "slot": 45,
+   "salt": "de50f7342f6494f51cdb5023b294c7bd",
+   "line": "{\"claim\":\"Anthropic offers selected partners access to models that are not public yet, some for $100M or more.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":86,\"ref\":\"r-2026-12-paid-early-access\",\"settles\":\"Settled when a partner or the company confirms such a contract.\",\"slot\":45,\"v\":1}"
+  },
+  {
+   "slot": 46,
+   "salt": "75e99c6b0ec1bbed1c0bcdc6f2ead8fb",
+   "line": "{\"claim\":\"Anthropic expects AI that can clearly improve itself as early as the middle of 2027.\",\"day\":\"2026-12-28\",\"due\":\"2027-07-31\",\"p\":57,\"ref\":\"r-2026-12-self-improving-ai-2027\",\"settles\":\"Settled by mid-2027, or when Anthropic reports that its own threshold has been reached.\",\"slot\":46,\"v\":1}"
+  },
+  {
+   "slot": 47,
+   "salt": "e61bed198fd91db2abdfb7392b4fba03",
+   "line": "{\"claim\":\"Anthropic expects to pay three cloud firms over $80B to run models through 2029, plus up to $100B for training.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":67,\"ref\":\"r-2026-02-compute-bill-180b\",\"settles\":\"Settled when Anthropic's reports show what it paid the three cloud firms until the end of 2029, and for what.\",\"slot\":47,\"v\":1}"
+  },
+  {
+   "slot": 48,
+   "salt": "43d8272da88bcd1cac5103ef6bdfd0d5",
+   "line": "{\"claim\":\"Amazon may switch some of its products to OpenAI models because Anthropic charges it more.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":63,\"ref\":\"r-2026-06-amazon-may-use-openai\",\"settles\":\"Settled when Amazon moves one of its products from Claude to OpenAI's models, or renews its terms with Anthropic.\",\"slot\":48,\"v\":1}"
+  },
+  {
+   "slot": 49,
+   "salt": "af23cf727ab1e42cc46002aa508681f8",
+   "line": "{\"claim\":\"Microsoft is moving some work in Excel and Outlook from Claude to its own cheaper models.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":93,\"ref\":\"r-2026-07-microsoft-own-models\",\"settles\":\"Settled when Microsoft, or two outlets with sources of their own, say that work in Excel or Outlook has left Claude, or that it stays.\",\"slot\":49,\"v\":1}"
+  },
+  {
+   "slot": 50,
+   "salt": "eed635e6e3f3555de71d5d6247f5dda4",
+   "line": "{\"claim\":\"Anthropic is building Playable pages for Claude: interactive pages in steps that open from a chat and react to the user.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":65,\"ref\":\"r-2026-12-playable-pages\",\"settles\":\"Settled when Claude gets such pages for its users or Anthropic announces them.\",\"slot\":50,\"v\":1}"
+  },
+  {
+   "slot": 51,
+   "salt": "07e202c7c7359d458d60d9a27864f088",
+   "line": "{\"claim\":\"Claude's meeting tool, so far limited to Google Meet, will also work as an app inside Zoom.\",\"day\":\"2026-12-28\",\"due\":null,\"p\":56,\"ref\":\"r-2026-12-x-2135803261211078757\",\"settles\":\"Settled when Claude's meeting tool opens inside Zoom for users, or when Anthropic or Zoom announces it.\",\"slot\":51,\"v\":1}"
+  }
+ ]
+}
