@@ -3,6 +3,16 @@
  "since": "2026-01-02",
  "posts": [
   {
+   "link": "https://x.com/i/status/2136825872703213573",
+   "day": "2026-12-26",
+   "by": "TestingCatalog",
+   "title": "Anthropic is building interactive Playable pages, report says",
+   "says": "A report says Anthropic is building Playable pages, interactive content in steps. A card in the chat opens them next to the conversation on computers, or on the whole screen on phones. Page and chat can answer each other.",
+   "matters": "Claude's answers could become things that users click through and respond to, not only read.",
+   "rumor": "Playable pages, lessons in steps inside Claude",
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2136543791209455758",
    "day": "2026-12-25",
    "by": "Somebody at Anthropic",
@@ -49,6 +59,16 @@
    "title": "Tens of thousands of AI agents run the company",
    "says": "Employees and two reports of researchers who worked inside Anthropic say that tens of thousands of agents run the company now. People find it hard to keep up with them.",
    "matters": "It is a look inside the first AI company on the stock market, and at how much of its work AI does already.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2135803261211078757",
+   "day": "2026-12-23",
+   "by": "A developer",
+   "title": "Claude's meeting helper is coming to Zoom, post reports",
+   "says": "Claude Meetings, so far limited to Google Meet, is reported to be coming to Zoom. During a call it would write out what is said, answer questions, take over tasks and build documents that change as people talk.",
+   "matters": "People who meet on Zoom could use Claude as a helper during their calls.",
    "rumor": null,
    "gone_from_x": null
   },
