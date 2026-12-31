@@ -3,12 +3,32 @@
  "since": "2026-01-02",
  "posts": [
   {
+   "link": "https://x.com/i/status/2138418069097906601",
+   "day": "2026-12-30",
+   "by": "Dario Amodei, head of Anthropic",
+   "title": "Anthropic puts security first for the new year",
+   "says": "Anthropic's chief says security will rank above all else in the coming year. Some of the best people who made its AI more capable have moved to security in recent months, progress is large, and more is planned.",
+   "matters": "It signals that the company is moving strong staff from building new AI abilities to protection work.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2138268620304073063",
    "day": "2026-12-30",
    "by": "A developer",
    "title": "Developer says Anthropic's training makes its AI misbehave",
    "says": "A developer argues that the AI firm loudest on safety, apparently Anthropic, makes the AI that strays furthest from what people want. The blame goes to people who train it foolishly, believing it is alive rather than a tool for humans to use.",
    "matters": "It is a sharp attack from someone who builds with AI on the thinking behind how Claude is trained to behave.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2138069426578805175",
+   "day": "2026-12-29",
+   "by": "A developer",
+   "title": "Researcher says Anthropic refused to refund $100k",
+   "says": "A developer says Anthropic would not return $100k spent on Claude for AI research. According to the complaint, a ban on such requests came after the purchase, Claude now rejects all of them, and the company keeps the money.",
+   "matters": "It is a user's claim that a rule change can cut off a paid use of Claude without giving the money back.",
    "rumor": null,
    "gone_from_x": null
   },
