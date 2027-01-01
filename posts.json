@@ -3,6 +3,46 @@
  "since": "2026-01-02",
  "posts": [
   {
+   "link": "https://x.com/i/status/2138823724597948788",
+   "day": "2026-12-31",
+   "by": "Anthropic",
+   "title": "Anthropic engineering chief admits mistakes on user privacy",
+   "says": "Rahul Patil, who heads engineering at Anthropic, says a recent close review with the team of user privacy and the company's systems against fraud was hard and turned up errors.",
+   "matters": "The company's own account is admitting fault on how user privacy was handled, which matters to anyone who uses Claude.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2138636430599434325",
+   "day": "2026-12-31",
+   "by": "The Information",
+   "title": "Claude Opus 5.6 blocks much AI training work, report says",
+   "says": "A report says Opus 5.6, Anthropic's newest model, refuses many tasks tied to training AI. This frustrates safety researchers, and some are dropping their paid plans for rivals such as Google and OpenAI.",
+   "matters": "Limits in the newest Claude model are reportedly costing Anthropic users among people who have long been friendly to it.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2138493207973376212",
+   "day": "2026-12-30",
+   "by": "A developer",
+   "title": "Developer says Claude Opus would not save Anthropic jokes",
+   "says": "A developer reports that a daily task gathers running jokes from team chats on Slack for marketing videos, and that Claude Opus refused to keep any about Anthropic or its chief Dario Amodei.",
+   "matters": "It raises the question of whether Claude treats jokes about its own maker differently from other jokes.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2138432487420301776",
+   "day": "2026-12-30",
+   "by": "Reuters",
+   "title": "Musk says he ended Anthropic use at SpaceX and Tesla",
+   "says": "Elon Musk says he shut Anthropic out of his companies SpaceX and Tesla. The reason he gives is a disagreement about what he calls tainted data.",
+   "matters": "It means two large companies led by Musk have, by his account, stopped working with Anthropic.",
+   "rumor": null,
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2138418069097906601",
    "day": "2026-12-30",
    "by": "Dario Amodei, head of Anthropic",
@@ -10,6 +50,16 @@
    "says": "Anthropic's chief says security will rank above all else in the coming year. Some of the best people who made its AI more capable have moved to security in recent months, progress is large, and more is planned.",
    "matters": "It signals that the company is moving strong staff from building new AI abilities to protection work.",
    "rumor": null,
+   "gone_from_x": null
+  },
+  {
+   "link": "https://x.com/i/status/2138402414143164851",
+   "day": "2026-12-30",
+   "by": "Reuters",
+   "title": "Anthropic reportedly faced failed hacking attempts",
+   "says": "A source says hackers tried and failed to get into Anthropic at roughly the time that Google's AI systems were breached.",
+   "matters": "It suggests that attackers are also targeting the company behind Claude, though the report says they did not succeed.",
+   "rumor": "Blocked hacking attempts like those Google reported",
    "gone_from_x": null
   },
   {
