@@ -3,6 +3,16 @@
  "since": "2026-01-02",
  "posts": [
   {
+   "link": "https://x.com/i/status/2138823726552809906",
+   "day": "2026-12-31",
+   "by": "Anthropic",
+   "title": "Anthropic says it wrongly shared users' chat names and locations",
+   "says": "Anthropic points to help pages on two incidents: taking a fraud-blocking test out of Claude, and sending chat names and location details by mistake to an outside firm it uses to stop fraud.",
+   "matters": "The company itself confirms that some details about users reached an outside firm by mistake.",
+   "rumor": "Sift fraud tracker in Claude gets chat titles",
+   "gone_from_x": null
+  },
+  {
    "link": "https://x.com/i/status/2138823724597948788",
    "day": "2026-12-31",
    "by": "Anthropic",
